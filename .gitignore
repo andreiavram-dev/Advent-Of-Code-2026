@@ -1,0 +1,13 @@
+# Ignore everything
+*
+
+# Unignore directories so Git can traverse them
+!*/
+
+# Unignore files with extensions
+!*.*
+
+# Manually unignore important extensionless files
+!.cpp
+!.txt
+
